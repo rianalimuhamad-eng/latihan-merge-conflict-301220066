@@ -1,3 +1,3 @@
 # Latihan Merge Conflict
 
-Perubahan ini dibuat dari branch fitur-a.
+Perubahan ini berasal dari branch fitur-a dan fitur-b.
