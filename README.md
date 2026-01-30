@@ -1,2 +1,3 @@
-# latihan-merge-conflict-301220066
-latihan penyelesaian merge conflict
+# Latihan Merge Conflict
+
+Perubahan ini dibuat dari branch fitur-b.
